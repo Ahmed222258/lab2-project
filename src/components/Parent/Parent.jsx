@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import Child from '../Child/Child';
+import '../Child/child.css';
 
 export default function Parent() {
   const [products, setProducts] = useState([
@@ -43,9 +44,12 @@ export default function Parent() {
   return (
     <div>
       <h2>Parent </h2>
+
+          <div className="card-row">
       {products.map(p => (
-        <Child key={p.id} pro={p}  deletefun={deleteProduct} />
+        <Child  pro={p} deletefun={deleteProduct} />
       ))}
+    </div>
     </div>
   );
 }
