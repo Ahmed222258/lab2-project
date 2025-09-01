@@ -1,5 +1,5 @@
 import React  from 'react';
-import Deletebtn from './deletebtn';
+import Deletebtn from './Deletebtn';
 import './child.css';
 export default function Child({pro,deletefun}) {
   console.log(pro);
